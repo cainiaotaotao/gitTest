@@ -1,5 +1,5 @@
 def greet(name: str) -> str:
-    return f"Hi, {name}! 我是支线version2修改的东西 小版本2"
+    return f"Hello, {name}! This is the master branch version."
 
 
 def main() -> None:
