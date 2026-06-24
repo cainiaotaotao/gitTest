@@ -1,5 +1,5 @@
 def greet(name: str) -> str:
-    return f"Hi, {name}! what the fuck"
+    return f"Hi, {name}! 我是支线version2修改的东西"
 
 
 def main() -> None:
